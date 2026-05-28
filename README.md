@@ -122,9 +122,7 @@ sta opensta/run_sta.tcl
 - ADP
 
 ---
-
-## Resume Value
-This project demonstrates:
+In conclusion this project demonstrates:
 - ASIC backend flow understanding
 - Timing closure methodology
 - Open-source ASIC toolchain expertise
