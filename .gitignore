@@ -1,0 +1,29 @@
+# OpenLane runs
+runs/
+designs/*/runs/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Linux
+.DS_Store
+
+# Generated GDS artifacts
+*.gds
+*.def
+*.lef
+*.spef
+
+# Reports
+reports/
